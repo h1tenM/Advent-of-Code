@@ -1,4 +1,5 @@
 .DS_Store
-!AOC_*/day*/*.cpp
 *.out
-*_input.txt
+# ignore everything in day folders except the source
+AOC_*/day*/*
+!AOC_*/day*/*.cpp
