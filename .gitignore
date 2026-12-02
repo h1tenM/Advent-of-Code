@@ -1,3 +1,4 @@
 .DS_Store
+!AOC_*/day*/*.cpp
 *.out
-*_input.txt
+*_input.txtls
